@@ -18,8 +18,10 @@ In the smaller 88-rack demo, you can take sensors offline yourself. Try the wors
 
 ### How I checked the results
 
+[![Verify demo](https://github.com/micahalaniz/dead-zone-mapper-demo/actions/workflows/verify.yml/badge.svg)](https://github.com/micahalaniz/dead-zone-mapper-demo/actions/workflows/verify.yml)
+
 I wrote a [Python script](https://github.com/micahalaniz/dead-zone-mapper-demo/blob/main/verify.py) to calculate coverage independently from rack and sensor positions. All 14,608 rack counts matched across 166 scenarios. The demo distinguishes direct sample readings from estimates so you can see what still needs a field check.
 
 [See the project and reproduce the tests](https://github.com/micahalaniz/dead-zone-mapper-demo#reproduce-the-coverage-check)
 
-I work with cooling controls, wireless sensor networks and alarm testing. I’m always happy to compare notes on remote troubleshooting. [Connect on LinkedIn](https://www.linkedin.com/in/micahalaniz/).
+My field work focuses on Water Sled and iCOM-S systems, wireless sensor networks and alarm testing. Based near Hillsboro and Forest Grove, Oregon, I enjoy connecting people working remotely with the technicians on site. [Connect on LinkedIn](https://www.linkedin.com/in/micahalaniz/).
