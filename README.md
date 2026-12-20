@@ -1,6 +1,20 @@
 # Data center cooling controls and remote troubleshooting
 
-I travel across the U.S. on a specialized team that handles difficult cooling controls escalations at hyperscale data centers. I built two simulations to show how I work through a problem with a site team and explain the next step to a customer.
+I travel across the U.S. on a specialized team that handles difficult cooling controls escalations at hyperscale data centers. These three independent simulations show how I check the evidence, work with the site team and explain the options to a customer.
+
+[Plan an expansion](https://micahalaniz.github.io/cooling-capacity-advisor/) · [Troubleshoot an alarm](https://micahalaniz.github.io/shift-zero-demo/) · [Find sensor gaps](https://micahalaniz.github.io/dead-zone-mapper-demo/)
+
+## [Cooling Capacity Advisor](https://micahalaniz.github.io/cooling-capacity-advisor/)
+
+**The customer wants 12 new racks. Can the hall carry them during maintenance?**
+
+[![Cooling Capacity Advisor shows six of twelve proposed racks fitting with one cooling unit offline](https://micahalaniz.github.io/cooling-capacity-advisor/preview.png)](https://micahalaniz.github.io/cooling-capacity-advisor/)
+
+All 12 fit with every unit running. Take one offline and the full proposal is 150 kW short. Six racks fit at the exact limit. Add a 10% planning margin and only two fit.
+
+Try changing the shared plant limit before recommending another cooling unit. The app compares a phased rollout with full deployment and generates a customer brief with annual cooling electricity estimates, assumptions and field checks.
+
+[Run the study](https://micahalaniz.github.io/cooling-capacity-advisor/) · [Check the math](https://github.com/micahalaniz/cooling-capacity-advisor#model-boundary) · [See the automated tests](https://github.com/micahalaniz/cooling-capacity-advisor/actions/workflows/check.yml)
 
 ## [Shift Zero](https://micahalaniz.github.io/shift-zero-demo/)
 
