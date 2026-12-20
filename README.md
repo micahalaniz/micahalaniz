@@ -1,12 +1,12 @@
-# I build tools for people who keep data centers running.
+# Which racks should the site team check first?
 
-My experience checking temperature sensors in the field shapes how I write software. I want the person walking down the aisle to know which rack to check, why it matters and what to measure.
+When I’m checking sensors on a data center floor, a good handoff saves a lot of walking. I built Dead Zone Mapper so someone working remotely can narrow the search before a technician heads down the aisle.
 
 ## [Dead Zone Mapper](https://micahalaniz.github.io/dead-zone-mapper-demo/)
 
 <a href="https://micahalaniz.github.io/dead-zone-mapper-demo/Dead-Zone-Mapper.mp4"><img align="right" width="190" alt="Watch the 90-second Dead Zone Mapper walkthrough" src="https://micahalaniz.github.io/dead-zone-mapper-demo/Cover.jpg"></a>
 
-**One sensor goes offline. Which racks just lost coverage?**
+**One failed sensor. Twelve racks to check.**
 
 In a simulated hall with 616 racks, I traced one sensor failure to 12 newly uncovered racks carrying 112 kW. The [site handoff](https://github.com/micahalaniz/dead-zone-mapper-demo/blob/main/handoff.csv) lists each rack and leaves room for readings at three heights.
 
@@ -22,4 +22,4 @@ I wrote a [Python script](https://github.com/micahalaniz/dead-zone-mapper-demo/b
 
 [See the project and reproduce the tests](https://github.com/micahalaniz/dead-zone-mapper-demo#reproduce-the-coverage-check)
 
-I'm interested in remote work building monitoring tools and helping teams troubleshoot data center issues. [Connect on LinkedIn](https://www.linkedin.com/in/micahalaniz/).
+I work with cooling controls, wireless sensor networks and alarm testing. I’m always happy to compare notes on remote troubleshooting. [Connect on LinkedIn](https://www.linkedin.com/in/micahalaniz/).
