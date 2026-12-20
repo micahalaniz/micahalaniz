@@ -1,6 +1,20 @@
-# Which racks should the site team check first?
+# Data center cooling controls and remote troubleshooting
 
-When I’m checking sensors on a data center floor, a good handoff saves a lot of walking. I built Dead Zone Mapper so someone working remotely can narrow the search before a technician heads down the aisle.
+I travel across the U.S. on a specialized team that handles difficult cooling controls escalations at hyperscale data centers. I built two simulations to show how I work through a problem with a site team and explain the next step to a customer.
+
+## [Shift Zero](https://micahalaniz.github.io/shift-zero-demo/)
+
+<a href="https://micahalaniz.github.io/shift-zero-demo/"><img align="right" width="154" alt="Play Shift Zero, a three-case data center simulation" src="https://micahalaniz.github.io/shift-zero-demo/preview.jpg"></a>
+
+**One rack reads 96°F. Does the customer need more cooling?**
+
+Replay ten minutes of readings, compare the dashboard with field measurements and check the point mapping. Then decide what you would tell the customer.
+
+I designed these three cases for people practicing remote technical support and technical sales interviews. Each ends with a sample handoff you can compare with your own.
+
+[Try the challenge](https://micahalaniz.github.io/shift-zero-demo/) · [Inspect the cases and code](https://github.com/micahalaniz/shift-zero-demo)
+
+<br clear="right">
 
 ## [Dead Zone Mapper](https://micahalaniz.github.io/dead-zone-mapper-demo/)
 
