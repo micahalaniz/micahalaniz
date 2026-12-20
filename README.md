@@ -14,7 +14,7 @@ All 12 fit with every unit running. Take one offline and the full proposal is 15
 
 Try changing the shared plant limit before recommending another cooling unit. The app compares a phased rollout with full deployment and generates a customer brief with annual cooling electricity estimates, assumptions and field checks.
 
-[Run the study](https://micahalaniz.github.io/cooling-capacity-advisor/) · [Check the math](https://github.com/micahalaniz/cooling-capacity-advisor#model-boundary) · [See the automated tests](https://github.com/micahalaniz/cooling-capacity-advisor/actions/workflows/check.yml)
+[Watch 36 seconds](https://micahalaniz.github.io/cooling-capacity-advisor/walkthrough.mp4) · [Run the study](https://micahalaniz.github.io/cooling-capacity-advisor/) · [Check the math](https://github.com/micahalaniz/cooling-capacity-advisor#model-boundary) · [See the automated tests](https://github.com/micahalaniz/cooling-capacity-advisor/actions/workflows/check.yml)
 
 ## [Shift Zero](https://micahalaniz.github.io/shift-zero-demo/)
 
@@ -26,7 +26,7 @@ Replay ten minutes of readings, compare the dashboard with field measurements an
 
 I designed these three cases for people practicing remote technical support and technical sales interviews. Each ends with a sample handoff you can compare with your own.
 
-[Try the challenge](https://micahalaniz.github.io/shift-zero-demo/) · [Inspect the cases and code](https://github.com/micahalaniz/shift-zero-demo)
+[Watch 36 seconds](https://micahalaniz.github.io/shift-zero-demo/walkthrough.mp4) · [Try the challenge](https://micahalaniz.github.io/shift-zero-demo/) · [Inspect the cases and code](https://github.com/micahalaniz/shift-zero-demo)
 
 <br clear="right">
 
@@ -52,4 +52,4 @@ I wrote a [Python script](https://github.com/micahalaniz/dead-zone-mapper-demo/b
 
 [See the project and reproduce the tests](https://github.com/micahalaniz/dead-zone-mapper-demo#reproduce-the-coverage-check)
 
-My field work focuses on Water Sled and iCOM-S systems, wireless sensor networks and alarm testing. Based near Hillsboro and Forest Grove, Oregon, I enjoy connecting people working remotely with the technicians on site. [Connect on LinkedIn](https://www.linkedin.com/in/micahalaniz/).
+My field work focuses on Water Sled and iCOM-S systems, wireless sensor networks and alarm testing. I enjoy connecting people working remotely with the technicians on site. [Connect on LinkedIn](https://www.linkedin.com/in/micahalaniz/).
